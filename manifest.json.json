@@ -1,0 +1,15 @@
+{
+  "name": "Saudi Tailors POS",
+  "short_name": "SaudiTailor",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#62101c",
+  "theme_color": "#62101c",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3059/3059518.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
